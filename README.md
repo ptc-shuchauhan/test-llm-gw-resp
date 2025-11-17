@@ -1,4 +1,4 @@
-# Environment variable required to run test
+# Required environment variables to run test
 
 ```
 export CLIENT_ID=<Value>
